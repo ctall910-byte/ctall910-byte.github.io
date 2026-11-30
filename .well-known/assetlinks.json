@@ -1,0 +1,16 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ctall910_byte.twa",
+        "sha256_cert_fingerprints": ["FD:0E:50:72:A6:5E:98:A8:DC:3B:80:A7:1B:8B:04:AE:30:A9:10:72:FF:77:D9:09:4B:5D:95:F1:08:61:3B:F0"]
+      }
+    }]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ctall910_byte.twa",
+        "sha256_cert_fingerprints": ["FD:0E:50:72:A6:5E:98:A8:DC:3B:80:A7:1B:8B:04:AE:30:A9:10:72:FF:77:D9:09:4B:5D:95:F1:08:61:3B:F0"]
+      }
+    }]
